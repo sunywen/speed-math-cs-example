@@ -1,3 +1,3 @@
 Welcome to SPEED classes!
 2
-This is anexample repository
+This is an example repository
